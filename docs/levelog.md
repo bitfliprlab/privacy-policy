@@ -14,7 +14,8 @@ FliprLab(이하 "개발자")은 레벨로그(이하 "앱") 이용자의 개인�
 
 - 약 이름·성분·함량, 처방(용량·요일·시작일), 복용 시각과 알림 설정
 - 복용 기록(복용·건너뜀, 시각, 메모)
-- 검사 결과(항목·수치·단위·기준범위·검사기관), 진료 일정, 약 사이 간격 규칙
+- 검사 결과(항목·수치·단위·기준범위·검사기관), 담당의가 안내한 목표 범위, 진료 일정, 약 사이 간격 규칙
+- 이용자가 적은 진단(예: 갑상선암·갑상선기능저하증)과 치료 이력(수술·방사성요오드 치료의 날짜와 종류) — 선택 입력
 - 앱 설정(알림 옵션, 앱 잠금 여부 등)
 
 이 정보에는 건강에 관한 정보가 포함될 수 있습니다. 이름·연락처·위치·기기 식별자는 수집하지 않습니다. 진료용 PDF에 이름을 넣는 칸은 선택이며, 입력한 이름은 그 PDF에만 들어가고 앱에 저장되지 않습니다.
@@ -86,7 +87,7 @@ FliprLab(이하 "개발자")은 레벨로그(이하 "앱") 이용자의 개인�
 
 ## 1. Data stored on your device
 
-Only what you enter: medications and prescriptions (dose, days, start date), reminder times, dose records (taken or skipped, time, notes), lab results (test, value, unit, reference range, lab), appointments, interval rules between medications, and app settings. This may include health information. It is stored on your device only and never sent to the developer. No name, contact details, location or device identifiers are collected. The optional name on a clinic PDF goes into that PDF only.
+Only what you enter: medications and prescriptions (dose, days, start date), reminder times, dose records (taken or skipped, time, notes), lab results (test, value, unit, reference range, lab), targets your care team gave you, appointments, interval rules between medications, optional diagnoses (e.g. thyroid cancer, hypothyroidism) and treatment history (dates and types of surgery or radioiodine therapy), and app settings. This may include health information. It is stored on your device only and never sent to the developer. No name, contact details, location or device identifiers are collected. The optional name on a clinic PDF goes into that PDF only.
 
 ## 2. Backups and exports
 
