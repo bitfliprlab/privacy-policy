@@ -19,3 +19,7 @@
 ## 조종면허 (수상레저 필기 실기)
 
 - [개인정보처리방침 / Privacy Policy](./boatlicense.html)
+
+## 레벨로그 (Levelog)
+
+- [개인정보처리방침 / Privacy Policy](./levelog.html)
